@@ -3,7 +3,7 @@ When an API call is successful
 ```json
 {
     "status" : "success",
-    "data" : { "post" : { "id" : 2, "title" : "Another blog post", "body" : "More content" }},
+    "data" : { "id" : 2, "title" : "Another blog post", "body" : "More content" },
     "message": ""
 }
 ```
