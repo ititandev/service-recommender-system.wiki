@@ -1,1 +1,1 @@
-# GET /services/:id
+# GET `/services/:id`
