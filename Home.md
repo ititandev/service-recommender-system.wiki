@@ -1,6 +1,10 @@
 **General**
 * [Response Format](https://github.com/ititandev/service-recommender-system/wiki/Response-Format)
 
+**Login & Signup**
+* [`POST /login`](https://github.com/ititandev/service-recommender-system/wiki/Login)
+* [`POST /signup`](https://github.com/ititandev/service-recommender-system/wiki/Signup)
+
 **Services**
 * [`GET /services`](https://github.com/ititandev/service-recommender-system/wiki/Get-services)
 * [`GET /services/:id`](https://github.com/ititandev/service-recommender-system/wiki/Get-services-by-id)
@@ -16,7 +20,7 @@
 **Comment & Reply & Rating**
 * [`GET /comments`](https://github.com/ititandev/service-recommender-system/wiki/Get-comments)
 * [`POST /comments`](https://github.com/ititandev/service-recommender-system/wiki/Create-comments)
-* [`POST /replys`](https://github.com/ititandev/service-recommender-system/wiki/Create-replys)
+* [`POST /replies`](https://github.com/ititandev/service-recommender-system/wiki/Create-replies)
 * [`PUT /comments`](https://github.com/ititandev/service-recommender-system/wiki/Change-comments)
-* [`PUT /replys`](https://github.com/ititandev/service-recommender-system/wiki/Change-replys)
+* [`PUT /replies`](https://github.com/ititandev/service-recommender-system/wiki/Change-replies)
 * [`POST /ratings`](https://github.com/ititandev/service-recommender-system/wiki/Rating-services)
