@@ -9,7 +9,9 @@
 * [`GET /locations`](https://github.com/ititandev/service-recommender-system/wiki/Get-all-locations)
 
 **Advertises**
-
+* [`GET /advertises`](https://github.com/ititandev/service-recommender-system/wiki/Get-advertises)
+* [`GET /advertises/:id`](https://github.com/ititandev/service-recommender-system/wiki/Get-advertises)
+* [`POST /advertises`](https://github.com/ititandev/service-recommender-system/wiki/Create-advertises)
 
 **Comment & Reply & Rating**
 * [`GET /comments`](https://github.com/ititandev/service-recommender-system/wiki/Get-comments)
@@ -17,5 +19,4 @@
 * [`POST /replys`](https://github.com/ititandev/service-recommender-system/wiki/Create-replys)
 * [`PUT /comments`](https://github.com/ititandev/service-recommender-system/wiki/Change-comments)
 * [`PUT /replys`](https://github.com/ititandev/service-recommender-system/wiki/Change-replys)
-* [`GET /ratings`](https://github.com/ititandev/service-recommender-system/wiki/Get-ratings)
 * [`POST /ratings`](https://github.com/ititandev/service-recommender-system/wiki/Rating-services)
