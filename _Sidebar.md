@@ -1,6 +1,10 @@
 **General**
 * [Response Format](https://github.com/ititandev/service-recommender-system/wiki/Response-Format)
 
+**Login & Signup**
+* [`POST /login`](https://github.com/ititandev/service-recommender-system/wiki/Login)
+* [`POST /signup`](https://github.com/ititandev/service-recommender-system/wiki/Signup)
+
 **Services**
 * [`GET /services`](https://github.com/ititandev/service-recommender-system/wiki/Get-services)
 * [`GET /services/:id`](https://github.com/ititandev/service-recommender-system/wiki/Get-services-by-id)
