@@ -10,7 +10,7 @@
 
 **Advertises**
 * [`GET /advertises`](https://github.com/ititandev/service-recommender-system/wiki/Get-advertises)
-* [`GET /advertises/:id`](https://github.com/ititandev/service-recommender-system/wiki/Get-advertises)
+* [`GET /advertises/:id`](https://github.com/ititandev/service-recommender-system/wiki/Get-by-id-advertises)
 * [`POST /advertises`](https://github.com/ititandev/service-recommender-system/wiki/Create-advertises)
 
 **Comment & Reply & Rating**
