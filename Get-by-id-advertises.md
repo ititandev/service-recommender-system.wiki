@@ -1,4 +1,4 @@
-# `GET /advertises/:id`
+# `GET /ads/:id`
 
 ## Required Header
 
