@@ -1,4 +1,4 @@
-# `POST/advertises`
+# `POST /ads`
 
 ## Required Header
 
