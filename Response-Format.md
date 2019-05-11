@@ -2,7 +2,7 @@
 When an API call is successful
 ```json
 {
-    "status" : "success",
+    "success" : true,
     "data" : { "id" : 2, "title" : "Another blog post", "body" : "More content" },
     "message": ""
 }
@@ -10,7 +10,7 @@ When an API call is successful
 
 ```json
 {
-    "status" : "success",
+    "success" : true,
     "data" : [
                  { "id" : 1, "title" : "A blog post", "body" : "Some useful content" },
                  { "id" : 2, "title" : "Another blog post", "body" : "More content" },
@@ -24,7 +24,7 @@ When an API call is successful
 When an API call fails due to an error on the server.
 ```json
 {
-    "status" : "error",
+    "success" : false,
     "message" : "Unable to communicate with database"
 }
 ```
