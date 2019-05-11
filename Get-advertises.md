@@ -7,7 +7,7 @@
 ### Required
 
 ### Optional
-* limit: limit the number of results
+* limit: limit the number of results, default = 2
 
 
 ## Data Params
