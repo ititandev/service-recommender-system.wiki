@@ -18,7 +18,6 @@
 * [`POST /ads`](https://github.com/ititandev/service-recommender-system/wiki/Create-advertises)
 
 **Comment & Reply & Rating**
-* [`GET /comments`](https://github.com/ititandev/service-recommender-system/wiki/Get-comments)
 * [`POST /comments`](https://github.com/ititandev/service-recommender-system/wiki/Create-comments)
 * [`POST /replies`](https://github.com/ititandev/service-recommender-system/wiki/Create-replies)
 * [`PUT /comments`](https://github.com/ititandev/service-recommender-system/wiki/Change-comments)
