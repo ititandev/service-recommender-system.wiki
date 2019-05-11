@@ -7,7 +7,6 @@
 ## Data Params
 ```json
 {
-    "serviceId": "5ccd4c86ea92292b92e3fb07",
     "commentId": "5ccd4c86ea94492beca63437",
     "content": "cmt1"
 }
