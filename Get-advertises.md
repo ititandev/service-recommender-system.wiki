@@ -3,7 +3,7 @@
 ## Required Header
 
 ## URL Params
-`/ads?limit=343`
+### `/ads?limit=10`
 ### Required
 
 ### Optional
