@@ -5,11 +5,11 @@ Get services with filter
 
 ## URL Params
 ### Required
-* status: `pending|active|inactive`
+* filterText: "a"
 ### Optional
-* filter: string in search box
-* location: location to searchc services
-* order: `price|rating` 
+* serviceType: string in search box
+* locationName: location to searchc services
+* status: `pending|active|inactive`
 
 ## Data Params
 
