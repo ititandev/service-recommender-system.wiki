@@ -3,13 +3,13 @@
 ## Required Header
 
 ## URL Params
-### Required
-
-### Optional
-
 
 ## Data Params
-
+```json
+{
+    "content": "cmt1"
+}
+```
 ## Success Response
 
 ## Error Response
