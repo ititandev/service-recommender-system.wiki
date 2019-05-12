@@ -32,3 +32,6 @@
 }
 ```
 ## Error Response
+```json
+{ success: false, data: data, message: "Not have Service Types yet" }
+```
