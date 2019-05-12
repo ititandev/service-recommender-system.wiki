@@ -11,7 +11,7 @@
 * [`POST /services`](https://github.com/ititandev/service-recommender-system/wiki/Create-services)
 * [`PUT /services`](https://github.com/ititandev/service-recommender-system/wiki/Change-status-services)
 * [`GET /locations`](https://github.com/ititandev/service-recommender-system/wiki/Get-all-locations)
-
+* [`GET /servicetypes`](https://github.com/ititandev/service-recommender-system/wiki/Get-all-locations)
 **Advertises**
 * [`GET /ads`](https://github.com/ititandev/service-recommender-system/wiki/Get-advertises)
 * [`GET /ads/:id`](https://github.com/ititandev/service-recommender-system/wiki/Get-by-id-advertises)
