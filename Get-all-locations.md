@@ -32,3 +32,11 @@
 }
 ```
 ## Error Response
+```json
+{ 
+"success": false, 
+"data": [], 
+"message": "Not have locations yet" 
+}
+
+```
