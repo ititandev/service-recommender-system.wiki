@@ -5,11 +5,14 @@ Get services with filter
 
 ## URL Params
 ### Required
-* filterText: "a"
+* filterText: the string in the search box.(if the filterText is "", it cover all the result.
 ### Optional
-* serviceType: string in search box
-* locationName: location to searchc services
+* serviceType: string in filter of the Service Type (to search). 
+* locationName: string in filter of the location of the service (to search).
 * status: `pending|active|inactive`
+pending: Dịch vụ chưa được admin duyệt.
+active:Dịch vụ đã được duyệt và có thể hiển thị lên trang tìm kiếm.
+inactive: Dịch vụ bị admin từ chối.
 
 ## Data Params
 
