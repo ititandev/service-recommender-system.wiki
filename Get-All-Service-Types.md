@@ -34,8 +34,8 @@
 ## Error Response
 ```json
 { 
-success: false, 
-data: [], 
-message: "Not have Service Types yet" 
+"success": false, 
+"data": [], 
+"message": "Not have Service Types yet" 
 }
 ```
