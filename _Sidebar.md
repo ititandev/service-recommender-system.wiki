@@ -1,5 +1,6 @@
 **General**
 * [Response Format](https://github.com/ititandev/service-recommender-system/wiki/Response-Format)
+* [Request API](https://github.com/ititandev/service-recommender-system/wiki/Request-API)
 
 **Login & Signup**
 * [`POST /login`](https://github.com/ititandev/service-recommender-system/wiki/Login)
@@ -10,7 +11,7 @@
 * [`GET /services/:id`](https://github.com/ititandev/service-recommender-system/wiki/Get-services-by-id)
 * [`POST /services`](https://github.com/ititandev/service-recommender-system/wiki/Create-services)
 * [`PUT /services`](https://github.com/ititandev/service-recommender-system/wiki/Change-status-services)
-* [`GET /locations`](https://github.com/ititandev/service-recommender-system/wiki/Get-all-locations)
+* [`GET /locations`](https://github.com/ititandev/serveice-recommender-system/wiki/Get-all-locations)
 * [`GET /servicetypes`](https://github.com/ititandev/service-recommender-system/wiki/Get-All-Service-Types)
 **Advertises**
 * [`GET /ads`](https://github.com/ititandev/service-recommender-system/wiki/Get-advertises)
