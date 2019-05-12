@@ -12,5 +12,16 @@
 }
 ```
 ## Success Response
-
+```json
+{
+    "success": true,
+    "message": "success",
+    "data": {
+        "_id": "5cd8326d82505f64458e00b5",
+        "user_id": "5cd62d0a5022522bda8d9b85",
+        "content": "Bình luận này rất hữu ích",
+        "date_time": "2019-05-12T14:49:17.404Z"
+    }
+}
+```
 ## Error Response
