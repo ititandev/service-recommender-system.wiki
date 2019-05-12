@@ -7,8 +7,15 @@
 ## Data Params
 ```json
 {
-    "serviceId": "5ccd4c86ea92292b92e3fb07",
-    "content": "cmt1"
+    "success": true,
+    "message": "success",
+    "data": {
+        "replies": [],
+        "_id": "5cd8330b7c6a8e69e33ed7e7",
+        "user_id": "5cd62d0a5022522bda8d9b85",
+        "content": "Tôi sẽ dẫn gia đình đến đây nhiều hơn",
+        "date_time": "2019-05-12T14:51:55.725Z"
+    }
 }
 ```
 ## Success Response
