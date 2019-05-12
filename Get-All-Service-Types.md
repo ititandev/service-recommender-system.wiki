@@ -1,0 +1,34 @@
+# GET /servicetypes
+
+## Required Header
+
+## URL Params
+### Required
+
+### Optional
+
+
+## Data Params
+
+## Success Response
+```json
+{
+    "success": true,
+    "message": "Find service Types",
+    "data": [
+        {
+            "_id": "5ccd4f2224fe4a35cc622589",
+            "name": "Food"
+        },
+        {
+            "_id": "5ccd4f4324fe4a35cc62258a",
+            "name": "Education"
+        },
+        {
+            "_id": "5ccd4f8724fe4a35cc62258b",
+            "name": "Fashion"
+        }
+    ]
+}
+```
+## Error Response
