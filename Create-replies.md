@@ -6,9 +6,10 @@
 
 ## Data Params
 ```json
-{
-    "commentId": "5ccd4c86ea94492beca63437",
-    "content": "cmt1"
+{ 
+	"commentId":"5cd6920a101138183e51f16d",
+	"content": "Bình luận này rất hữu ích" 
+	
 }
 ```
 ## Success Response
