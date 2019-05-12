@@ -20,6 +20,6 @@
 **Comment & Reply & Rating**
 * [`POST /comments`](https://github.com/ititandev/service-recommender-system/wiki/Create-comments)
 * [`POST /replies`](https://github.com/ititandev/service-recommender-system/wiki/Create-replies)
-* [`PUT /comments`](https://github.com/ititandev/service-recommender-system/wiki/Change-comments)
+* [`PUT /comments`](https://github.com/ititandev/service-recommender-system/wiki/Change-comments-(not-finished))
 * [`PUT /replies`](https://github.com/ititandev/service-recommender-system/wiki/Change-replies)
 * [`POST /ratings`](https://github.com/ititandev/service-recommender-system/wiki/Rating-services)
