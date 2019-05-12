@@ -6,16 +6,10 @@
 
 ## Data Params
 ```json
-{
-    "success": true,
-    "message": "success",
-    "data": {
-        "replies": [],
-        "_id": "5cd8330b7c6a8e69e33ed7e7",
-        "user_id": "5cd62d0a5022522bda8d9b85",
-        "content": "Tôi sẽ dẫn gia đình đến đây nhiều hơn",
-        "date_time": "2019-05-12T14:51:55.725Z"
-    }
+{ 
+	"serviceId":"5ccd53a3286f162f6bc8e0aa",
+	"content": "Tôi sẽ dẫn gia đình đến đây nhiều hơn"
+	
 }
 ```
 ## Success Response
