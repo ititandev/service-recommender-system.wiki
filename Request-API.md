@@ -1,7 +1,7 @@
 ## Request new API
 * example
 ## Fix old API
-* example
+* GET /ads
 
 ## Doing
 * `POST /service`
