@@ -6,7 +6,9 @@
     "email": "a",
     "password": "a",
     "firstname": "ITitan",
-    "lastname": "Dev"
+    "lastname": "Dev",
+    "avatar": "https://us.v-cdn.net/6022045/uploads/defaultavatar.png",
+    "phone": "0547253353"
 }
 ```
 ## Success Response
