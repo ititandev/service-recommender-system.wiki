@@ -3,7 +3,8 @@
 ## Data Params
 ```json
 {
-    "provider_id": "5cd69960101138183e51f190"
+	"provider_id": "5cd69960101138183e51f190",
+	"message": "I want to use your service"
 }
 ```
 ## Success Response
@@ -11,11 +12,12 @@
 {
     "success": true,
     "message": {
-        "_id": "5cd8e98766536612a1603f04",
+        "_id": "5cd8ebe611771a167aa20bc8",
         "user": "5cd62d0a5022522bda8d9b85",
         "provider": "5cd69960101138183e51f190",
+        "message": "I want to use your service",
         "status": "new",
-        "data_time": "2019-05-13T03:50:31.537Z",
+        "data_time": "2019-05-13T04:00:38.516Z",
         "__v": 0
     }
 }
