@@ -1,4 +1,5 @@
-# `POST /requests`
+# `GET /requests`
+Get requests from the user for provider
 ## Require Header
 Provider token in the Authorization header
 
