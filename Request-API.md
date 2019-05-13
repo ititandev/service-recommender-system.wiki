@@ -4,6 +4,7 @@
 * POST /servicetypes
 * DELETE /servicetypes
 * DELETE /ads
+* DELETE /users
 ## Fix old API
 * GET /ads
 
