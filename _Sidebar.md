@@ -13,14 +13,16 @@
 * [`PUT /services`](https://github.com/ititandev/service-recommender-system/wiki/Change-status-services)
 * [`GET /locations`](https://github.com/ititandev/serveice-recommender-system/wiki/Get-all-locations)
 * [`GET /servicetypes`](https://github.com/ititandev/service-recommender-system/wiki/Get-All-Service-Types)
+
 **Advertises**
 * [`GET /ads`](https://github.com/ititandev/service-recommender-system/wiki/Get-advertises)
 * [`GET /ads/:id`](https://github.com/ititandev/service-recommender-system/wiki/Get-by-id-advertises)
 * [`POST /ads`](https://github.com/ititandev/service-recommender-system/wiki/Create-advertises)
 
-**Comment & Reply & Rating**
+**Comment & Reply & Rating & Request service**
 * [`POST /comments`](https://github.com/ititandev/service-recommender-system/wiki/Create-comments)
 * [`POST /replies`](https://github.com/ititandev/service-recommender-system/wiki/Create-replies)
 * [`PUT /comments`](https://github.com/ititandev/service-recommender-system/wiki/Change-comments-(not-finished))
 * [`PUT /replies`](https://github.com/ititandev/service-recommender-system/wiki/Change-replies)
 * [`POST /ratings`](https://github.com/ititandev/service-recommender-system/wiki/Rating-services)
+* [`POST /requests`](https://github.com/ititandev/service-recommender-system/wiki/Request-services)
