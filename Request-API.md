@@ -5,4 +5,3 @@
 
 ## Doing
 * `POST /service`
-* `POST /request`
