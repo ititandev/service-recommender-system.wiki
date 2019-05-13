@@ -27,3 +27,4 @@
 * [`POST /ratings`](https://github.com/ititandev/service-recommender-system/wiki/Rating-services)
 * [`POST /requests`](https://github.com/ititandev/service-recommender-system/wiki/Request-services)
 * [`GET /requests`](https://github.com/ititandev/service-recommender-system/wiki/Get-request-services)
+* [`PUT /requests`](https://github.com/ititandev/service-recommender-system/wiki/Seen-request-services)
