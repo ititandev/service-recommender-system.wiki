@@ -1,4 +1,4 @@
-# `PUT /servicetypes/:d`
+# `PUT /servicetypes/:id`
 
 ## Required Header
 `
