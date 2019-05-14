@@ -18,6 +18,8 @@
 * [`GET /ads`](https://github.com/ititandev/service-recommender-system/wiki/Get-advertises)
 * [`GET /ads/:id`](https://github.com/ititandev/service-recommender-system/wiki/Get-by-id-advertises)
 * [`POST /ads`](https://github.com/ititandev/service-recommender-system/wiki/Create-advertises)
+* [`DELETE /ads/:id`](https://github.com/ititandev/service-recommender-system/wiki/Delete-advertisement)
+
 
 **Comment & Reply & Rating & Request service**
 * [`POST /comments`](https://github.com/ititandev/service-recommender-system/wiki/Create-comments)
