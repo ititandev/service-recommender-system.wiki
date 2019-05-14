@@ -3,7 +3,7 @@ Get services with filter
 
 ## Required Header
 
-## URL Params
+## Param Request
 ### Required
 * filterText: the string in the search box.(if the filterText is "", it cover all the result.
 ### Optional
@@ -14,7 +14,7 @@ Get services with filter
 active:Dịch vụ đã được duyệt và có thể hiển thị lên trang tìm kiếm.
 inactive: Dịch vụ bị admin từ chối.)
 
-## Data Params
+## Body Request
 
 ## Success Response
 ```json

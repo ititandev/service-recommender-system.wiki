@@ -4,13 +4,13 @@
 `
 Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI1Y2Q2MmQwYTUwMjI1MjJiZGE4ZDliODUiLCJyb2xlIjoidXNlciIsImlhdCI6MTU1NzU1NjMzMiwiZXhwIjoxNTU4MTYxMTMyfQ.3-CntYRbi2WSTF2KDTc8KrNZH6jLG0h26qRepGYSIkk
 `
-## URL Params
+## Param Request
 ### Required
 
 ### Optional
 
 
-## Data Params
+## Body Request
 ```json
 { 
 	"serviceId":"5cd710417098ba20c747a9c4",

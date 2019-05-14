@@ -2,13 +2,13 @@
 
 ## Required Header
 
-## URL Params
+## Param Request
 ### Required
 
 ### Optional
 
 
-## Data Params
+## Body Request
 ```json
 {
     "banner": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e0/WPVG_icon_2016.svg/1024px-WPVG_icon_2016.svg.png",

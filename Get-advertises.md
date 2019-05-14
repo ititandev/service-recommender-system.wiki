@@ -2,7 +2,7 @@
 
 ## Required Header
 
-## URL Params
+## Param Request
 ### `/ads?limit=10`
 ### Required
 
@@ -10,7 +10,7 @@
 * limit: limit the number of results, default = 2
 
 
-## Data Params
+## Body Request
 
 ## Success Response
 ```

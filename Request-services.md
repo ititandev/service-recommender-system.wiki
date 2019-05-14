@@ -3,7 +3,7 @@
 User token in Authorization header
 
 `Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI1Y2Q2MmQwYTUwMjI1MjJiZGE4ZDliODUiLCJyb2xlIjoidXNlciIsImlhdCI6MTU1NzcxNzMwNCwiZXhwIjoxNTU4MzIyMTA0fQ.V6Vbx89lcKXcTEsfyMR-a1UBZ7dG7tG8u0mS_ZApYX8`
-## Data Params
+## Body Request
 ```json
 {
     "provider_id": "5cd69960101138183e51f190",

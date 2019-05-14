@@ -2,14 +2,14 @@
 
 ## Required Header
 
-## URL Params
+## Param Request
 id: id of the service that you want to see the content.
 ### Required
 
 ### Optional
 
 
-## Data Params
+## Body Request
 
 ## Success Response
 ```json

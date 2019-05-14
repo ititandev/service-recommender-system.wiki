@@ -8,7 +8,7 @@ User or provider must log in
 `Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI1Y2Q2OTk2MDEwMTEzODE4M2U1MWYxOTAiLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE1NTc4MTEyNzQsImV4cCI6MTU1ODQxNjA3NH0.BKebudykd7FIscA2Qqn2hxyeb6Djg9LjP6KCk1IZ1gw`
 
 
-## Data Params
+## Body Request
 ```json
 {
   "avatar": "https://material-ui.com/static/images/grid-list/breakfast.jpg",

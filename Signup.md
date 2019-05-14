@@ -1,6 +1,6 @@
 # `POST /signup`
 
-## Data Params
+## Body Request
 ```json
 {
     "email": "a",

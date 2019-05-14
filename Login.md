@@ -1,6 +1,6 @@
 # `POST /login`
 
-## Data Params
+## Body Request
 ```json
 {
     "email": "email@gmail.com",

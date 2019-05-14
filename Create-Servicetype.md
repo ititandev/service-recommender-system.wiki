@@ -6,7 +6,7 @@ Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI1Y2Q2MmQwYTUwMjI1
 `
 
 
-## Data Params
+## Body Request
 ```json
 { 
     "name": "Van hoa"

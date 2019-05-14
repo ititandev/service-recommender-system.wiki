@@ -4,7 +4,7 @@ Seen request from the user
 Provider token in the Authorization header
 
 `Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI1Y2Q2OTk2MDEwMTEzODE4M2U1MWYxOTAiLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE1NTc3MjA0MzAsImV4cCI6MTU1ODMyNTIzMH0.UNt9R6dw77ijyZH_lIUXTlx-YjpL_4a5px5em0fvmKs`
-## Data Params
+## Body Request
 ```json
 {
     "request_id": "5cd8ebe611771a167aa20bc8"

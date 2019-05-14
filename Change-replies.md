@@ -2,13 +2,13 @@
 
 ## Required Header
 
-## URL Params
+## Param Request
 ### Required
 
 ### Optional
 
 
-## Data Params
+## Body Request
 
 ## Success Response
 
