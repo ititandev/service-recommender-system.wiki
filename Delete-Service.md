@@ -25,3 +25,10 @@ id: 5cda511c00af241b4943e96b
 }
 ```
 ## Error Response
+```json
+{
+    "success": false,
+    "message": "the service is not existed",
+    "data": "5cda511c00af241b4943e96b23"
+}
+```
