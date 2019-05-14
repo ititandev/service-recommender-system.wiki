@@ -14,6 +14,7 @@
 * [`PUT /services`](https://github.com/ititandev/service-recommender-system/wiki/Change-status-services)
 * [`GET /locations`](https://github.com/ititandev/serveice-recommender-system/wiki/Get-all-locations)
 * [`GET /servicetypes`](https://github.com/ititandev/service-recommender-system/wiki/Get-All-Service-Types)
+* [`POST /servicetypes`](https://github.com/ititandev/service-recommender-system/wiki/Create-Servicetype)
 * [`PUT /servicetypes/:id`](https://github.com/ititandev/service-recommender-system/wiki/Change-Servicetype-Status)
 
 **Advertises**
