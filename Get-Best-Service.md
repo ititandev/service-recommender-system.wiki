@@ -1,14 +1,5 @@
-# `POST /services/best`
+# `GET /services/best`
 
-## Required Header
-
-## URL Params
-### Required
-
-### Optional
-
-
-## Data Params
 
 ## Success Response
 ```json
