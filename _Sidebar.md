@@ -2,9 +2,10 @@
 * [Response Format](https://github.com/ititandev/service-recommender-system/wiki/Response-Format)
 * [Request API](https://github.com/ititandev/service-recommender-system/wiki/Request-API)
 
-**Login & Signup**
+**Login & Signup & User**
 * [`POST /login`](https://github.com/ititandev/service-recommender-system/wiki/Login)
 * [`POST /signup`](https://github.com/ititandev/service-recommender-system/wiki/Signup)
+* [`PUT /users/:id`](https://github.com/ititandev/service-recommender-system/wiki/Change-user)
 
 **Services**
 * [`GET /services`](https://github.com/ititandev/service-recommender-system/wiki/Get-services)
