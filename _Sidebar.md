@@ -8,6 +8,7 @@
 * [`PUT /users/:id`](https://github.com/ititandev/service-recommender-system/wiki/Change-user)
 
 **Services**
+* [`GET /services/best`](https://github.com/ititandev/service-recommender-system/wiki/Get-Best-Service)
 * [`GET /services`](https://github.com/ititandev/service-recommender-system/wiki/Get-services)
 * [`GET /services/:id`](https://github.com/ititandev/service-recommender-system/wiki/Get-services-by-id)
 * [`POST /services`](https://github.com/ititandev/service-recommender-system/wiki/Create-services)
