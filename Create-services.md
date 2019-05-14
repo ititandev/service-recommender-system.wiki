@@ -4,6 +4,7 @@
 
 ## Required Header
 User or provider must log in
+
 `Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI1Y2Q2OTk2MDEwMTEzODE4M2U1MWYxOTAiLCJyb2xlIjoicHJvdmlkZXIiLCJpYXQiOjE1NTc4MTEyNzQsImV4cCI6MTU1ODQxNjA3NH0.BKebudykd7FIscA2Qqn2hxyeb6Djg9LjP6KCk1IZ1gw`
 
 
@@ -26,6 +27,7 @@ User or provider must log in
 }
 ```
 ## Success Response
+```json
 {
     "comments": [],
     "images": [
@@ -52,8 +54,11 @@ User or provider must log in
     "datetime": "2019-05-14T05:21:25.189Z",
     "__v": 0
 }
+```
 ## Error Response
+```json
 {
     "success": false,
     "message": "Authentication failed"
 }
+```
