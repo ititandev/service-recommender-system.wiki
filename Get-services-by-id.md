@@ -4,9 +4,6 @@
 
 ## Param Request
 id: id of the service that you want to see the content.
-### Required
-
-### Optional
 
 
 ## Body Request

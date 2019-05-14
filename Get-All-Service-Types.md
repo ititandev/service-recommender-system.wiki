@@ -3,9 +3,6 @@
 ## Required Header
 
 ## Param Request
-### Required
-
-### Optional
 
 
 ## Body Request

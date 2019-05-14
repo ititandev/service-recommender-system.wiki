@@ -8,9 +8,6 @@ Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI1Y2Q2MmQwYTUwMjI1
 `
 id: 5cda511c00af241b4943e96b
 `
-### Required
-
-### Optional
 
 
 ## Body Request

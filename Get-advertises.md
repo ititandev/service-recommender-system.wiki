@@ -4,9 +4,6 @@
 
 ## Param Request
 ### `/ads?limit=10`
-### Required
-
-### Optional
 * limit: limit the number of results, default = 2
 
 
