@@ -6,6 +6,7 @@
 * [`POST /login`](https://github.com/ititandev/service-recommender-system/wiki/Login)
 * [`POST /signup`](https://github.com/ititandev/service-recommender-system/wiki/Signup)
 * [`PUT /users/:id`](https://github.com/ititandev/service-recommender-system/wiki/Change-user)
+* [`DELETE /users/:id`](https://github.com/ititandev/service-recommender-system/wiki/Delete-User)
 
 **Services**
 * [`GET /services/best`](https://github.com/ititandev/service-recommender-system/wiki/Get-Best-Service)
