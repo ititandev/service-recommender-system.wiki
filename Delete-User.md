@@ -25,6 +25,6 @@ Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI1Y2RhN2M0MzA2Y2Ix
 {
     "success": false,
     "message": "the user is not existed",
-    "data": asdfakjsld32323lkj23lkj2
+    "data": "asdfakjsld32323lkj23lkj2"
 }
 ```
