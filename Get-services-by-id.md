@@ -1,6 +1,8 @@
 # `GET /services/:id`
 
 ## Required Header
+Authorization: token của user đang đăng nhập 
+
 
 ## Param Request
 id: id of the service that you want to see the content.
