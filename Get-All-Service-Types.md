@@ -3,7 +3,7 @@
 ## Required Header
 
 ## Param Request
-
+status : active|inactive|pending
 
 ## Body Request
 
