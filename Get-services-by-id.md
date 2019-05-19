@@ -16,81 +16,57 @@ id: id of the service that you want to see the content.
 {
     "success": true,
     "data": [
-        {
-            "rating": {
-                "total": 1,
-                "points": 5
-            },
-            "info": {
-                "location_id": {
-                    "_id": "5ccd4e7d24fe4a35cc622587",
-                    "name": "Ho Chi Minh"
+        [
+            {
+                "rating": {
+                    "total": 1,
+                    "points": 5
                 },
-                "address": "234 Lý Thường Kiệt",
-                "price": "5000VND-10000VND",
-                "website": "https://www.foody.vn",
-                "content": "Cung cấp các món ngon bình dân."
-            },
-            "comments": [
-                {
-                    "replies": [
-                        {
-                            "_id": "5cd691e6101138183e51f164",
-                            "user_id": {
-                                "_id": "5cd62d0a5022522bda8d9b85",
-                                "firstname": "ITitan",
-                                "lastname": "Dev",
-                                "avatar": "https://pixel.nymag.com/imgs/daily/vulture/2018/11/02/02-avatar-2.w700.h700.jpg"
-                            },
-                            "content": "Yes!",
-                            "date_time": "2018-04-30T10:00:00.000Z"
-                        },
-                        {
-                            "_id": "5cd691e6101138183e51f165",
-                            "user_id": {
-                                "_id": "5cd62d0a5022522bda8d9b85",
-                                "firstname": "ITitan",
-                                "lastname": "Dev",
-                                "avatar": "https://pixel.nymag.com/imgs/daily/vulture/2018/11/02/02-avatar-2.w700.h700.jpg"
-                            },
-                            "content": "No",
-                            "date_time": "2018-04-30T10:00:00.000Z"
-                        }
-                    ],
-                    "_id": "5cd6920a101138183e51f16d",
-                    "user_id": {
-                        "_id": "5cd62d0a5022522bda8d9b85",
-                        "firstname": "ITitan",
-                        "lastname": "Dev",
-                        "avatar": "https://pixel.nymag.com/imgs/daily/vulture/2018/11/02/02-avatar-2.w700.h700.jpg"
+                "info": {
+                    "location_id": {
+                        "_id": "5ccd4e7d24fe4a35cc622587",
+                        "name": "Ho Chi Minh"
                     },
-                    "content": "Website rat hay",
-                    "date_time": "2018-04-29T10:00:10.000Z"
-                }
-            ],
-            "images": [
-                "https://banner2.kisspng.com/20180627/zkj/kisspng-android-google-play-flat-avatar-5b340fe303b272.1119788915301385950152.jpg",
-                "https://banner2.kisspng.com/20180627/zkj/kisspng-android-google-play-flat-avatar-5b340fe303b272.1119788915301385950152.jpg"
-            ],
-            "ratings": [
-                "5cd6c48190848d6369d0bd24"
-            ],
-            "_id": "5ccd53a3286f162f6bc8e0aa",
-            "avatar": "https://material-ui.com/static/images/grid-list/breakfast.jpg",
-            "name": "foody",
-            "description": "Website cung cap dia diem an uong",
-            "provider_id": {
-                "_id": "5cd62d0a5022522bda8d9b85",
-                "firstname": "ITitan",
-                "lastname": "Dev",
-                "avatar": "https://pixel.nymag.com/imgs/daily/vulture/2018/11/02/02-avatar-2.w700.h700.jpg"
-            },
-            "category_id": {
-                "_id": "5ccd4f2224fe4a35cc622589",
-                "name": "Food"
-            },
-            "status": "inactive"
-        }
+                    "address": "23 Thống Nhất, quận 1",
+                    "price": "50000 VND",
+                    "website": "bongdaplus.vn"
+                },
+                "comments": [],
+                "images": [
+                    "https://ichef.bbci.co.uk/news/976/cpsprodpb/27C9/production/_103158101_tha.jpg",
+                    "https://ichef.bbci.co.uk/news/976/cpsprodpb/27C9/production/_103158101_tha.jpg"
+                ],
+                "ratings": [
+                    {
+                        "_id": "5cd82ed216f9365bd2db8670",
+                        "service_id": "5cdd633a90adbc5d95cd3316",
+                        "user_id": "5cdd5e8f90adbc5d95cd3311",
+                        "points": 3,
+                        "date_time": "2019-05-12T14:40:55.593Z",
+                        "__v": 0
+                    }
+                ],
+                "_id": "5cdd633a90adbc5d95cd3316",
+                "avatar": "https://images.foody.vn/res/g90/896108/prof/s576x330/foody-upload-api-foody-mobile-avar-190329172843.jpg",
+                "name": "Thuê sân bóng đá Thống Nhất",
+                "description": "Cho thuê sân bóng để bạn luyện tập nâng cao trình độ.",
+                "user_id": null,
+                "datetime": "2019-05-13T04:00:38.516Z",
+                "provider_id": {
+                    "_id": "5cd69960101138183e51f190",
+                    "firstname": "Zalo",
+                    "lastname": "Group",
+                    "avatar": "https://i.pinimg.com/originals/0d/36/e7/0d36e7a476b06333d9fe9960572b66b9.jpg"
+                },
+                "servicetype": {
+                    "_id": "5cd98dcf6c1bed67b05f7229",
+                    "name": "Thể thao",
+                    "status": "active",
+                    "__v": 0
+                },
+                "status": "active"
+            }
+        ]
     ],
     "message": "Found service"
 }
