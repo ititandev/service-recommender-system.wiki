@@ -1,9 +1,12 @@
 # `GET /api/services/:id`
 
 ## Required Header
+
+###Optional 
 ```
 Authorization: token của user đang đăng nhập 
 ```
+Nếu không có Authorization thì vẫn trả về service nhưng trường ratings là mảng rỗng.
 
 ## Param Request
 id: id of the service that you want to see the content.
