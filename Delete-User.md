@@ -1,4 +1,4 @@
-# `DELETE /users/:id`
+# `DELETE /api/users/:id`
 * Only admin can delete user.
 ## Required Header
 `

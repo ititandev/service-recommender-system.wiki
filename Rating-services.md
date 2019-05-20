@@ -1,4 +1,4 @@
-# `POST /ratings`
+# `POST /api/ratings`
 
 ## Required Header
 `

@@ -1,4 +1,4 @@
-# `DELETE /services/:id`
+# `DELETE /api/services/:id`
 
 ## Required Header
 `

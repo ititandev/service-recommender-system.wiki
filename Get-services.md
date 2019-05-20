@@ -1,4 +1,4 @@
-# `GET /services`
+# `GET /api/services`
 Get services with filter
 
 ## Required Header

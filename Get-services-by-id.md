@@ -1,4 +1,4 @@
-# `GET /services/:id`
+# `GET /api/services/:id`
 
 ## Required Header
 ```

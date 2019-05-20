@@ -1,4 +1,4 @@
-# PUT /services
+# `PUT /api/services`
 
 ## Required Header
 

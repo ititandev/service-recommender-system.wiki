@@ -1,4 +1,4 @@
-# `PUT /users/:id`
+# `PUT /api/users/:id`
 * Only admin can modify other user
 * Only admin can modify role of user
 ## Required Header

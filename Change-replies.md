@@ -1,4 +1,4 @@
-# `PUT /replies`
+# `PUT /api/replies`
 
 ## Required Header
 

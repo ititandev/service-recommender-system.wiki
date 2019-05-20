@@ -1,4 +1,4 @@
-# `PUT /requests`
+# `PUT /api/requests`
 Seen request from the user
 ## Require Header
 Provider token in the Authorization header

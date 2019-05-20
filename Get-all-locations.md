@@ -1,4 +1,4 @@
-# GET /locations
+# GET /api/locations
 
 
 ## Success Response

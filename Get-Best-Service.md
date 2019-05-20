@@ -1,4 +1,4 @@
-# `GET /services/best`
+# `GET /api/services/best`
 
 
 ## Success Response

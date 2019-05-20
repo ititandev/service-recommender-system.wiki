@@ -1,4 +1,4 @@
-# `POST /servicetypes`
+# `POST /api/servicetypes`
 
 ## Required Header
 `

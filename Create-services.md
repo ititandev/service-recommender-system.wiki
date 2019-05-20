@@ -1,4 +1,4 @@
-# POST /services
+# `POST /api/services`
 * If user logs in, user_id is uid, provider_id is null
 * If provider logs in, user_id is null, provider_id is uid
 

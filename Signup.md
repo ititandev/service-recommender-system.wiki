@@ -1,4 +1,4 @@
-# `POST /signup`
+# `POST /api/signup`
 
 ## Body Request
 ```json

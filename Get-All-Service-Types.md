@@ -1,4 +1,4 @@
-# GET /servicetypes
+# GET /api/servicetypes
 
 ## Required Header
 
