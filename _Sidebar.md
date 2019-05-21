@@ -18,6 +18,7 @@
 * [`GET /api/servicetypes`](https://github.com/ititandev/service-recommender-system/wiki/Get-All-Service-Types)
 * [`POST /api/servicetypes`](https://github.com/ititandev/service-recommender-system/wiki/Create-Servicetype)
 * [`PUT /api/servicetypes/:id`](https://github.com/ititandev/service-recommender-system/wiki/Change-Servicetype-Status)
+* [`DELETE /api/services/:id`](https://github.com/ititandev/service-recommender-system/wiki/Delete-Service)
 
 **Advertises**
 * [`GET /api/ads`](https://github.com/ititandev/service-recommender-system/wiki/Get-advertises)
