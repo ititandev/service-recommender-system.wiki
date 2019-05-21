@@ -13,7 +13,7 @@
 * [`GET /api/services`](https://github.com/ititandev/service-recommender-system/wiki/Get-services)
 * [`GET /api/services/:id`](https://github.com/ititandev/service-recommender-system/wiki/Get-services-by-id)
 * [`POST /api/services`](https://github.com/ititandev/service-recommender-system/wiki/Create-services)
-* [`PUT /api/services`](https://github.com/ititandev/service-recommender-system/wiki/Change-status-services)
+* [`PUT /api/services/:id`](https://github.com/ititandev/service-recommender-system/wiki/Change-status-services)
 * [`GET /api/locations`](https://github.com/ititandev/service-recommender-system/wiki/Get-all-locations)
 * [`GET /api/servicetypes`](https://github.com/ititandev/service-recommender-system/wiki/Get-All-Service-Types)
 * [`POST /api/servicetypes`](https://github.com/ititandev/service-recommender-system/wiki/Create-Servicetype)
