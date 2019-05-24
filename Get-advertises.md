@@ -1,13 +1,14 @@
 # `GET /api/ads`
-
+* For user or not log in: get ads with `status` = `running`
+* For provider: get own ads with `status` = `pending|running|done`
+* For admin: get all ads with `status` = `pending|running|done`
 ## Required Header
+If the user logged in, `Authorization` header must be provided
 
 ## Param Request
-### `/ads?limit=10`
-* limit: limit the number of results, default = 2
+* If the user is user or not log in: `limit`, with default = 4
+* If the user is provider/admin: no param request
 
-
-## Body Request
 
 ## Success Response
 ```
