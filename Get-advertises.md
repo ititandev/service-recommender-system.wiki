@@ -5,6 +5,7 @@
 ## Required Header
 If the user logged in, `Authorization` header must be provided
 
+`Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI1Y2Q2NDJlYTE0MjYwZDU1NDgzZDczMTciLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE1NTg3MjE5OTUsImV4cCI6MTU1OTMyNjc5NX0.3urZVlM2VDldRWFSMq3c907XxNHU3qKyI5wTDq6aby0`
 ## Param Request
 * If the user is user or not log in: `limit`, with default = 4
 * If the user is provider/admin: no param request
