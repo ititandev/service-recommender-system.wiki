@@ -7,6 +7,7 @@ User token in Authorization header
 ```json
 {
     "provider_id": "5cd69960101138183e51f190",
+    "service": "5cdd633a90adbc5d95cd3316",
     "message": "I want to use your service"
 }
 ```
