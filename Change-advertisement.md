@@ -1,4 +1,4 @@
-# `DELETE /api/ads/:id`
+# `PUT /api/ads/:id`
 * Provider can change own advertisement, except the status of the advertisement
 * Admin can change advertisement, include the status of the advertisement
 ## Header Request 
