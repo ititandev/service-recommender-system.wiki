@@ -22,7 +22,7 @@
 
 **Advertises**
 * [`GET /api/ads`](https://github.com/ititandev/service-recommender-system/wiki/Get-advertises)
-* [`GET /api/tracking/:id](https://github.com/ititandev/service-recommender-system/wiki/Tracking-advertises)
+* [`GET /api/tracking/:id`](https://github.com/ititandev/service-recommender-system/wiki/Tracking-advertises)
 * [`POST /api/ads`](https://github.com/ititandev/service-recommender-system/wiki/Create-advertises)
 * [`DELETE /api/ads/:id`](https://github.com/ititandev/service-recommender-system/wiki/Delete-advertisement)
 * [`PUT /api/ads/:id`](https://github.com/ititandev/service-recommender-system/wiki/Change-advertisement)
