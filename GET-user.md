@@ -43,7 +43,6 @@ Admin token must be provided
 ```json
 {
     "success": false,
-    "data": [],
-    "message": "Result not found"
+    "message": "Authentication failed JsonWebTokenError: jwt must be provided"
 }
 ```
