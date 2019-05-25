@@ -9,7 +9,12 @@ Admin token must be provided
 
 
 ## Body Request
-
+example: `role` is `admin` or `provider`
+```json
+{
+	"role": ["admin", "provider"]
+}
+```
 ## Success Response
 ```json
 {
@@ -34,6 +39,26 @@ Admin token must be provided
             "lastname": "Group",
             "role": "provider",
             "phone": "03652353625",
+            "avatar": "https://i.pinimg.com/originals/0d/36/e7/0d36e7a476b06333d9fe9960572b66b9.jpg"
+        },
+        {
+            "_id": "5cdd5ede90adbc5d95cd3313",
+            "email": "manhld@gmail.com",
+            "password": "$2b$10$0gwpL5M5u4HdP4o2qz2yyODc0TYhAqYM7b934ZsV5vW5tlE3Jgg9q",
+            "firstname": "Lê Đức",
+            "lastname": "Mạnh",
+            "role": "provider",
+            "phone": "0329381231",
+            "avatar": "https://i.pinimg.com/originals/0d/36/e7/0d36e7a476b06333d9fe9960572b66b9.jpg"
+        },
+        {
+            "_id": "5cdd5f0a90adbc5d95cd3314",
+            "email": "taitd@gmail.com",
+            "password": "$2b$10$0gwpL5M5u4HdP4o2qz2yyODc0TYhAqYM7b934ZsV5vW5tlE3Jgg9q",
+            "firstname": "Thân Đức",
+            "lastname": "Tài",
+            "role": "admin",
+            "phone": "0230459321",
             "avatar": "https://i.pinimg.com/originals/0d/36/e7/0d36e7a476b06333d9fe9960572b66b9.jpg"
         }
     ]
