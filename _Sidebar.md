@@ -5,7 +5,7 @@
 **Login & Signup & User**
 * [`POST /api/login`](https://github.com/ititandev/service-recommender-system/wiki/Login)
 * [`POST /api/signup`](https://github.com/ititandev/service-recommender-system/wiki/Signup)
-* [`GET /api/users`](https://github.com/ititandev/service-recommender-system/wiki/GET-user)
+* [`GET /api/users`](https://github.com/ititandev/service-recommender-system/wiki/Get-user)
 * [`PUT /api/users/:id`](https://github.com/ititandev/service-recommender-system/wiki/Change-user)
 * [`DELETE /api/users/:id`](https://github.com/ititandev/service-recommender-system/wiki/Delete-User)
 
