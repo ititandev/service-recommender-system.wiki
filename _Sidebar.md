@@ -27,6 +27,8 @@
 * [`POST /api/ads`](https://github.com/ititandev/service-recommender-system/wiki/Create-advertises)
 * [`DELETE /api/ads/:id`](https://github.com/ititandev/service-recommender-system/wiki/Delete-advertisement)
 * [`PUT /api/ads/:id`](https://github.com/ititandev/service-recommender-system/wiki/Change-advertisement)
+* [`GET /api/views/:id`](https://github.com/ititandev/service-recommender-system/wiki/Get-view-advertisement)
+* [`GET /api/clicks/:id`](https://github.com/ititandev/service-recommender-system/wiki/Get-click-advertisement)
 
 
 **Comment & Reply & Rating & Request service**
