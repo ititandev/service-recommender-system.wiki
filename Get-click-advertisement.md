@@ -17,14 +17,25 @@ Provider/Admin 's token must be provided
     "data": [
         {
             "_id": {
+                "ad_id": "5ccd53d39c6b54297aad85cd",
                 "year": 2019,
                 "month": 5,
-                "day": 25
+                "day": 26
             },
-            "count": 8
+            "count": 1
         },
         {
             "_id": {
+                "ad_id": "5ccd53d39c6b54297aad85cd",
+                "year": 2019,
+                "month": 5,
+                "day": 21
+            },
+            "count": 13
+        },
+        {
+            "_id": {
+                "ad_id": "5ccd53d39c6b54297aad85cd",
                 "year": 2019,
                 "month": 5,
                 "day": 24
@@ -33,11 +44,12 @@ Provider/Admin 's token must be provided
         },
         {
             "_id": {
+                "ad_id": "5ccd53d39c6b54297aad85cd",
                 "year": 2019,
                 "month": 5,
-                "day": 21
+                "day": 25
             },
-            "count": 18
+            "count": 4
         }
     ]
 }
