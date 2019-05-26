@@ -17,39 +17,43 @@ Provider/Admin 's token must be provided
     "data": [
         {
             "_id": {
-                "ad_id": "5ccd53d39c6b54297aad85cd",
                 "year": 2019,
                 "month": 5,
-                "day": 26
+                "day": 21,
+                "ad_id": "5ccd53d39c6b54297aad85cd"
             },
-            "count": 1
+            "count": 43,
+            "date": "2019-05-21T00:01:37.656Z"
         },
         {
             "_id": {
-                "ad_id": "5ccd53d39c6b54297aad85cd",
                 "year": 2019,
                 "month": 5,
-                "day": 21
+                "day": 24,
+                "ad_id": "5ccd53d39c6b54297aad85cd"
             },
-            "count": 13
+            "count": 55,
+            "date": "2019-05-24T11:52:23.444Z"
         },
         {
             "_id": {
-                "ad_id": "5ccd53d39c6b54297aad85cd",
                 "year": 2019,
                 "month": 5,
-                "day": 24
+                "day": 25,
+                "ad_id": "5ccd53d39c6b54297aad85cd"
             },
-            "count": 2
+            "count": 202,
+            "date": "2019-05-25T03:14:47.671Z"
         },
         {
             "_id": {
-                "ad_id": "5ccd53d39c6b54297aad85cd",
                 "year": 2019,
                 "month": 5,
-                "day": 25
+                "day": 26,
+                "ad_id": "5ccd53d39c6b54297aad85cd"
             },
-            "count": 4
+            "count": 118,
+            "date": "2019-05-26T04:05:17.039Z"
         }
     ]
 }
