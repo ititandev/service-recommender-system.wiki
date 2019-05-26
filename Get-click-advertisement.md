@@ -17,43 +17,43 @@ Provider/Admin 's token must be provided
     "data": [
         {
             "_id": {
+                "ad_id": "5ccd53d39c6b54297aad85cd",
                 "year": 2019,
                 "month": 5,
-                "day": 21,
-                "ad_id": "5ccd53d39c6b54297aad85cd"
+                "day": 21
             },
-            "count": 43,
-            "date": "2019-05-21T00:01:37.656Z"
+            "count": 13,
+            "date": "2019-05-21T00:05:39.479Z"
         },
         {
             "_id": {
+                "ad_id": "5ccd53d39c6b54297aad85cd",
                 "year": 2019,
                 "month": 5,
-                "day": 24,
-                "ad_id": "5ccd53d39c6b54297aad85cd"
+                "day": 24
             },
-            "count": 55,
-            "date": "2019-05-24T11:52:23.444Z"
+            "count": 2,
+            "date": "2019-05-24T14:22:00.279Z"
         },
         {
             "_id": {
+                "ad_id": "5ccd53d39c6b54297aad85cd",
                 "year": 2019,
                 "month": 5,
-                "day": 25,
-                "ad_id": "5ccd53d39c6b54297aad85cd"
+                "day": 25
             },
-            "count": 202,
-            "date": "2019-05-25T03:14:47.671Z"
+            "count": 4,
+            "date": "2019-05-25T09:39:25.051Z"
         },
         {
             "_id": {
+                "ad_id": "5ccd53d39c6b54297aad85cd",
                 "year": 2019,
                 "month": 5,
-                "day": 26,
-                "ad_id": "5ccd53d39c6b54297aad85cd"
+                "day": 26
             },
-            "count": 118,
-            "date": "2019-05-26T04:05:17.039Z"
+            "count": 1,
+            "date": "2019-05-26T09:34:44.773Z"
         }
     ]
 }
