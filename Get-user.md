@@ -5,16 +5,17 @@ Get all users
 Admin token must be provided
 
 `Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI1Y2Q2NDJlYTE0MjYwZDU1NDgzZDczMTciLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE1NTg3MjE5OTUsImV4cCI6MTU1OTMyNjc5NX0.3urZVlM2VDldRWFSMq3c907XxNHU3qKyI5wTDq6aby0`
+
 ## Param Request
+`GET /api/users?role=`
 
+role value:
+* user: 4
+* provider: 2
+* admin: 1
+* sum of above roles
 
-## Body Request
-example: `role` is `admin` or `provider`
-```json
-{
-	"role": ["admin", "provider"]
-}
-```
+Example: `GET /api/users?role=3` to get user is provider or admin.
 ## Success Response
 ```json
 {
