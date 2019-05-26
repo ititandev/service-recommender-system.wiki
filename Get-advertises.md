@@ -35,6 +35,7 @@ If the user logged in, `Authorization` header must be provided
                 "max_views": 10
             },
             "views": 7,
+            "clicks": 1,
             "data_time": "2019-05-11T11:29:39.534Z"
         },
         {
@@ -56,6 +57,7 @@ If the user logged in, `Authorization` header must be provided
                 "max_views": 1000
             },
             "views": 7,
+            "clicks": 2,
             "data_time": "2019-05-11T23:27:17.766Z"
         }
     ]
