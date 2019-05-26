@@ -10,22 +10,19 @@ Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI1Y2Q2MmQwYTUwMjI1
 ## Body Request
 ```json
 { 
-	"status":"active"
+    "status": "active"
 }
 ```
 ## Success Response
 ```json
 {
     "success": true,
-    "message": "service is update",
-    "data": "active"
+    "data": {
+        "_id": "5ce2949e187c6c0024a0186a",
+        "name": "Sinh học",
+        "status": "active",
+        "__v": 0
+    }
 }
 ```
 ## Error Response
-```json
-{
-    "success": false,
-    "message": "not found the service type to update",
-    "data": "5cda5279ef6e6d3facd7612f"
-}
-```
