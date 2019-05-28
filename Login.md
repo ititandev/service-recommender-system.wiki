@@ -19,7 +19,6 @@
         "user": {
             "_id": "5cd62d0a5022522bda8d9b85",
             "email": "a",
-            "password": "$2b$10$L4Iaoz7K1gVbkqWaWiX0pufnOlZsA0cy9bFRxo6SCGcQ4wQ1LtTD6",
             "firstname": "ITitan",
             "lastname": "Dev",
             "role": "user",
