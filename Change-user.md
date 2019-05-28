@@ -9,7 +9,7 @@ Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI1Y2RhN2M0MzA2Y2Ix
 ```json
 {
   "email": "a",
-  "password": "$2b$10$0gwpL5M5u4HdP4o2qz2yyODc0TYhAqYM7b934ZsV5vW5tlE3Jgg9q",
+  "password": "a",
   "firstname": "a",
   "lastname": "a",
   "role": "user",
